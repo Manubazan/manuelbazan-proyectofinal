@@ -1,0 +1,1 @@
+Prompt base para generar imágenes en NightCafe.
